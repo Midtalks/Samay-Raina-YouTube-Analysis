@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project analyzes publicly available performance metrics for eight selected videos from Samay Raina's YouTube channel. It explores video views, likes, comments, engagement rates, and third-party subscriber-growth estimates.
+This project analyzes publicly available performance metrics for ten selected videos from Samay Raina's YouTube channel. It explores video views, likes, comments, engagement rates, and third-party subscriber-growth estimates.
 
-The project demonstrates an end-to-end data analysis workflow using Python, SQL, Excel, MySQL, and Power BI. The findings are presented through visualizations, a cleaned analysis report, SQL queries, and an interactive Power BI dashboard.
+The project demonstrates an end-to-end data analysis workflow using Python, SQL, Excel, MySQL, and Power BI. The findings are presented through visualizations, a cleaned analysis report, SQL queries, and a two-page interactive Power BI dashboard.
 
 ## Objectives
 
@@ -38,49 +38,65 @@ The Excel workbook contains the following sheets:
 - `SocialBlade_Monthly` — monthly subscriber-change estimates
 - `HypeAuditor_History` — subscriber-count snapshots
 
-The analysis covers eight selected videos and historical subscriber information collected from third-party sources.
+The video-performance dashboard covers ten selected videos. Subscriber analysis uses historical information collected from third-party sources.
 
 ## Key Findings
 
-Based on the eight videos included in the dataset:
+Based on the current Power BI dashboard:
 
-- **Total views:** approximately 523.86 million
-- **Average views per video:** approximately 65.48 million
-- **Highest views:** IGL S2 EP5, approximately 82.84 million
-- **Highest like rate:** *Samay Raina - STILL ALIVE (Full Special)*, approximately 5.465%
-- **Lowest like rate:** IGL S2 EP5, approximately 1.551%
-- **Average like rate:** approximately 2.999%
-- **Average comment rate:** approximately 0.121%
+- **Total views:** 695 million
+- **Total likes:** 19 million
+- **Total comments:** 717 thousand
+- **Videos analysed:** 10
+- **Latest subscribers:** approximately 12.45 million
+- **HypeAuditor total subscriber change:** approximately 941 thousand
+- **Social Blade subscriber growth:** approximately 6 million
 
-These findings describe the selected sample only and should not be interpreted as a complete measure of channel performance.
+These findings describe the selected dataset and available reporting periods only. Subscriber-growth figures from different providers should not be treated as directly equivalent.
 
 ## Subscriber Growth Analysis
 
 ### Social Blade
 
-The Social Blade data contains monthly subscriber-change estimates. The recorded changes from April to September 2026 total approximately 4.53 million subscribers.
+The Social Blade data contains monthly subscriber-change estimates from January 2025 to September 2026.
+
+The Power BI dashboard presents monthly subscriber changes separately to show reported growth and losses over time.
 
 These figures are third-party estimates and may differ from official YouTube Analytics data.
 
 ### HypeAuditor
 
-The HypeAuditor dataset contains subscriber-count snapshots recorded on selected dates. The analysis examines changes in reported subscriber counts over the available observation period.
+The HypeAuditor dataset contains subscriber-count snapshots recorded on selected dates.
+
+The available records cover September 2026 to December 2026. The analysis examines subscriber-count trends and changes between reported observations.
 
 HypeAuditor snapshots and Social Blade monthly estimates use different reporting methods and time intervals, so their results should not be treated as directly equivalent.
 
 ## Visualizations and Dashboard
 
-The project includes the following visualizations:
+The Power BI report contains two pages.
 
-- Like rate by video
-- Views versus like rate
-- Monthly subscriber changes reported by Social Blade
-- HypeAuditor subscriber-count trend
-- Views by video in Power BI
-- KPI cards for total views, average views, and average like rate
-- Subscriber-growth charts for Social Blade and HypeAuditor
+### Page 1: YouTube Channel Analytics
 
-The Power BI dashboard brings the main video-performance metrics and subscriber trends together in one report.
+- Total Views KPI
+- Total Likes KPI
+- Total Comments KPI
+- Videos Analysed KPI
+- Top Videos by Views
+- Views Distribution by Video Type
+- Likes & Comments Comparison
+- Top 5 Most Liked Videos
+- Video Performance Data Table
+- Video Type Slicer
+
+### Page 2: Subscriber Growth Analysis
+
+- Latest Subscribers (Millions)
+- HypeAuditor Total Subscriber Change
+- Social Blade Subscriber Growth
+- HypeAuditor Subscriber Growth Over Time
+- Social Blade Monthly Subscriber Growth
+- HypeAuditor Daily Subscriber Change
 
 ## Project Files and Outputs
 
@@ -104,11 +120,13 @@ The Power BI dashboard brings the main video-performance metrics and subscriber 
 5. Generated charts using Matplotlib.
 6. Exported the analysis results to CSV.
 7. Stored and queried analytical data using MySQL and SQL.
-8. Created a Power BI dashboard to communicate the findings.
+8. Imported the relevant datasets into Power BI.
+9. Created DAX measures and KPI cards.
+10. Developed a two-page Power BI dashboard to communicate video performance and subscriber trends.
 
 ## Limitations
 
-- The analysis covers only eight selected videos and is not representative of the entire channel.
+- The analysis covers ten selected videos and is not representative of the entire channel.
 - Video views, likes, and comments may change over time.
 - Some values are approximate or collected at different times.
 - Social Blade and HypeAuditor provide third-party estimates or snapshots, not official YouTube Analytics data.
